@@ -22,4 +22,4 @@ A responsive, self-contained portfolio website for AceQuill Studio.
 
 ## Important
 
-Portfolio examples are explicitly marked as demonstration samples. The contact form is a mailto-based front end and does not save submissions to a database. Editorial photographs are loaded from Unsplash URLs.
+Portfolio examples are explicitly marked as demonstration samples. The contact form is a mailto-based front end and does not save submissions to a database. The founder portrait is stored locally in assets/toheeb-ace.webp. Editorial photographs are loaded from Unsplash URLs.
