@@ -1,5 +1,9 @@
-# src/main.tsx
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+import { BrowserRouter } from 'react-router-dom';
+import App from './App';
+import './styles.css';
 
-This mounts the React app and global styles.
-
-The complete original project source is being uploaded from the prepared AceQuill Studio project bundle.
+ReactDOM.createRoot(document.getElementById('root')!).render(
+  <React.StrictMode><BrowserRouter><App /></BrowserRouter></React.StrictMode>
+);
