@@ -1,5 +1,3 @@
-# vite.config.ts
-
-This configures Vite with the React plugin.
-
-The complete original project source is being uploaded from the prepared AceQuill Studio project bundle.
+import { defineConfig } from 'vite';
+import react from '@vitejs/plugin-react';
+export default defineConfig({ plugins: [react()] });
