@@ -1,5 +1,4 @@
-# tsconfig.json
-
-This is the root TypeScript project configuration.
-
-The complete original project source is being uploaded from the prepared AceQuill Studio project bundle.
+{
+  "files": [],
+  "references": [{"path":"./tsconfig.app.json"},{"path":"./tsconfig.node.json"}]
+}
