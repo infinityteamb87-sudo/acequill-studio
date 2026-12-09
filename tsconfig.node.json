@@ -1,5 +1,1 @@
-# tsconfig.node.json
-
-This contains TypeScript settings for Vite configuration files.
-
-The complete original project source is being uploaded from the prepared AceQuill Studio project bundle.
+{"compilerOptions":{"tsBuildInfoFile":"./node_modules/.tmp/tsconfig.node.tsbuildinfo","target":"ES2022","lib":["ES2023"],"module":"ESNext","skipLibCheck":true,"moduleResolution":"bundler","allowImportingTsExtensions":true,"verbatimModuleSyntax":true,"moduleDetection":"force","noEmit":true,"strict":true},"include":["vite.config.ts"]}
